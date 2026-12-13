@@ -67,8 +67,8 @@ impl Network {
 
     pub fn api(self) -> &'static str {
         match self {
-            Network::Mainnet => "https://api.outlayer.fastnear.com",
-            Network::Testnet => "https://testnet-api.outlayer.fastnear.com",
+            Network::Mainnet => "https://api.outlayer.ai",
+            Network::Testnet => "https://testnet-api.outlayer.ai",
         }
     }
 

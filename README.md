@@ -1,6 +1,6 @@
 # outlayer-verify
 
-Check for yourself that an [OutLayer](https://outlayer.fastnear.com) execution really happened: that
+Check for yourself that an [OutLayer](https://app.outlayer.ai) execution really happened: that
 it ran inside genuine Intel TDX hardware, that the code was a build approved on the NEAR blockchain,
 and that it produced *your* output from *your* input.
 
